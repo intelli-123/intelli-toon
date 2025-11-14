@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1,
+        "name": "Alice",
+        "role": "admin",
+        "email": "alice@example.com",
+        "address": "123 Main Street",
+        "city": "New York",
+        "pin": "10001",
+        "skill": "JavaScript"
+    },
+    {
+        "id": 2,
+        "name": "Bob",
+        "role": "user",
+        "email": "bob@example.com",
+        "address": "456 Elm Avenue",
+        "city": "San Francisco",
+        "pin": "94105",
+        "skill": "Python"
+    },
+    {
+        "id": 3,
+        "name": "Charlie",
+        "role": "editor",
+        "email": "charlie@example.com",
+        "address": "789 Oak Lane",
+        "city": "Chicago",
+        "pin": "60601",
+        "skill": "Java"
+    },
+    {
+        "id": 4,
+        "name": "Diana",
+        "role": "manager",
+        "email": "diana@example.com",
+        "address": "321 Maple Drive",
+        "city": "Austin",
+        "pin": "73301",
+        "skill": "Agile"
+    },
+    {
+        "id": 5,
+        "name": "Ethan",
+        "role": "developer",
+        "email": "ethan@example.com",
+        "address": "654 Pine Street",
+        "city": "Seattle",
+        "pin": "98101",
+        "skill": "Go"
+    },
+    {
+        "id": 6,
+        "name": "Fiona",
+        "role": "designer",
+        "email": "fiona@example.com",
+        "address": "987 Birch Road",
+        "city": "Boston",
+        "pin": "02108",
+        "skill": "UI/UX"
+    },
+    {
+        "id": 7,
+        "name": "George",
+        "role": "tester",
+        "email": "george@example.com",
+        "address": "111 Cedar Blvd",
+        "city": "Denver",
+        "pin": "80202",
+        "skill": "Selenium"
+    },
+    {
+        "id": 8,
+        "name": "Hannah",
+        "role": "analyst",
+        "email": "hannah@example.com",
+        "address": "222 Walnut Street",
+        "city": "Miami",
+        "pin": "33101",
+        "skill": "Data Analysis"
+    },
+    {
+        "id": 9,
+        "name": "Ian",
+        "role": "architect",
+        "email": "ian@example.com",
+        "address": "333 Chestnut Ave",
+        "city": "Dallas",
+        "pin": "75201",
+        "skill": "System Design"
+    },
+    {
+        "id": 10,
+        "name": "Julia",
+        "role": "support",
+        "email": "julia@example.com",
+        "address": "444 Spruce Lane",
+        "city": "Los Angeles",
+        "pin": "90001",
+        "skill": "Customer Service"
+    },
+    {
+        "id": 11,
+        "name": "Kevin",
+        "role": "security",
+        "email": "kevin@example.com",
+        "address": "555 Aspen Drive",
+        "city": "Phoenix",
+        "pin": "85001",
+        "skill": "Cybersecurity"
+    },
+    {
+        "id": 12,
+        "name": "Laura",
+        "role": "devops",
+        "email": "laura@example.com",
+        "address": "666 Poplar Street",
+        "city": "Portland",
+        "pin": "97201",
+        "skill": "CI/CD"
+    },
+    {
+        "id": 13,
+        "name": "Mike",
+        "role": "consultant",
+        "email": "mike@example.com",
+        "address": "777 Redwood Blvd",
+        "city": "Atlanta",
+        "pin": "30301",
+        "skill": "Business Analysis"
+    },
+    {
+        "id": 14,
+        "name": "Nina",
+        "role": "trainer",
+        "email": "nina@example.com",
+        "address": "888 Willow Way",
+        "city": "Houston",
+        "pin": "77001",
+        "skill": "Training"
+    },
+    {
+        "id": 15,
+        "name": "Oscar",
+        "role": "intern",
+        "email": "oscar@example.com",
+        "address": "999 Palm Street",
+        "city": "San Diego",
+        "pin": "92101",
+        "skill": "HTML"
+    }
+]

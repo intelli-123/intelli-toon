@@ -1,0 +1,11 @@
+{
+  "name": "toon-benchmark",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@byjohann/toon": "^0.6.0",
+    "@google/generative-ai": "^0.11.0",
+    "@toon-format/toon": "^1.0.0",
+    "dotenv": "^17.2.3"
+  }
+}
