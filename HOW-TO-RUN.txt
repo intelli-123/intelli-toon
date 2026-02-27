@@ -1,0 +1,12 @@
+clone repo : https://github.com/intelli-123/intelli-toon
+
+cd intelli-toon
+
+create .env add gemini api your_api_key_here : GEMINI_API_KEY=your_api_key_here
+
+install dependencies: 
+    npm init -y
+    npm install @google/generative-ai @toon-format/toon dotenv
+    
+run:
+  node app.js
